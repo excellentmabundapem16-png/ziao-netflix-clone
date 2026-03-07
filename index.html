@@ -32,29 +32,33 @@
     <main>
         <section id="tranding-now">
             <h2>Trending now</h2>
-<div class="content">
-     <div class="card" id="c-1">
-                <span>1</span>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="scrollCarousel(-1)">&#10094;</button>
+                <div class="content">
+                    <div class="card" id="c-1">
+                        <span>1</span>
+                    </div>
+                    <div class="card" id="c-2">
+                        <span>2</span>
+                    </div>
+                    <div class="card" id="c-3">
+                        <span>3</span>
+                    </div>
+                    <div class="card" id="c-4">
+                        <span>4</span>
+                    </div>
+                    <div class="card" id="c-5">
+                        <span>5</span>
+                    </div>
+                    <div class="card" id="c-6">
+                        <span>6</span>
+                    </div>
+                    <div class="card" id="c-7">
+                        <span>7</span>
+                    </div>
+                </div>
+                <button class="carousel-btn next" onclick="scrollCarousel(1)">&#10095;</button>
             </div>
-            <div class="card" id="c-2">
-                <span>2</span>
-            </div>
-            <div class="card" id="c-3">
-                <span>3</span>
-            </div>
-            <div class="card" id="c-4">
-                <span>4</span>
-            </div>
-            <div class="card" id="c-5">
-                <span>5</span>
-            </div>
-            <div class="card" id="c-6">
-                <span>6</span>
-            </div>
-            <div class="card" id="c-7">
-                <span>7</span>
-            </div>
-        </div>
         </section>
 
         <section id="More-reasons-to-join">
@@ -178,6 +182,19 @@ Kids profiles come with PIN-protected parental controls that let you restrict th
 </select>
 
  </footer>
+
+<script>
+function scrollCarousel(direction) {
+    const content = document.querySelector('.content');
+    const scrollAmount = 220; // Card width (200px) + gap (20px)
+    
+    if (direction === 1) {
+        content.scrollLeft += scrollAmount;
+    } else {
+        content.scrollLeft -= scrollAmount;
+    }
+}
+</script>
 
 </body>
 </html>
